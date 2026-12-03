@@ -1,4 +1,5 @@
 # Windows Endpoint Security Monitoring and Threat Detection Using Splunk
+![Windows SOC Monitoring Dashboard](Screenshots/dashboard-01.png)
 
 ## 1. Project Overview
 
